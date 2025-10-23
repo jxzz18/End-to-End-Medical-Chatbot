@@ -1,0 +1,8 @@
+# Environment variables for the Medical Chatbot
+# Copy this file to .env and replace the placeholder values with your actual API keys
+
+# Pinecone API Key - Get from https://www.pinecone.io/
+PINECONE_API_KEY=your_pinecone_api_key_here
+
+# OpenAI API Key - Get from https://platform.openai.com/
+OPENAI_API_KEY=your_openai_api_key_here
